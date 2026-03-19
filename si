@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadow Informática | Rafael</title>
+    <style>
+        body {
+            background-color: #0b0b0b;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(90deg, #000, #8b0000);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #ff0000;
+        }
+        .hero {
+            padding: 50px 20px;
+            text-align: center;
+            background: url('https://img.freepik.com/free-photo/abstract-digital-grid-background-with-dots-lines_53876-121088.jpg') no-repeat center;
+            background-size: cover;
+        }
+        .hero h1 { font-size: 3em; color: #ff0000; text-shadow: 2px 2px #000; }
+        .services {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 40px;
+        }
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            padding: 20px;
+            margin: 10px;
+            width: 250px;
+            border-radius: 10px;
+            transition: 0.3s;
+            text-align: center;
+        }
+        .card:hover { border-color: #ff0000; transform: scale(1.05); }
+        .btn-whatsapp {
+            background-color: #25d366;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        footer { text-align: center; padding: 20px; background: #000; font-size: 0.8em; color: #666; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SHADOW INFORMÁTICA</h1>
+    <p>Técnico Responsável: <strong>Rafael</strong></p>
+</header>
+
+<section class="hero">
+    <h2>Manutenção de Alta Performance</h2>
+    <p>Reparos, Upgrades e Soluções com a velocidade do Shadow.</p>
+    <a href="https://wa.me/SEUNUMERO" class="btn-whatsapp">SOLICITAR ORÇAMENTO AGORA</a>
+</section>
+
+<section class="services">
+    <div class="card">
+        <h3>⚙️ Manutenção</h3>
+        <p>Limpeza completa e troca de pasta térmica para seu PC não esquentar.</p>
+    </div>
+    <div class="card">
+        <h3>🚀 Upgrade</h3>
+        <p>Melhoramos sua máquina para rodar tudo no ultra.</p>
+    </div>
+    <div class="card">
+        <h3>🔧 Reparo</h3>
+        <p>Conserto de hardware e diagnóstico preciso de falhas.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Shadow Informática - Atendimento Especializado por Rafael.
+</footer>
+
+</body>
+</html>
